@@ -1,0 +1,192 @@
+C:\xampp\htdocs\emp-monitor\Backend\admin\src\database\MySqlConnection.js
+C:\xampp\htdocs\emp-monitor\Backend\admin\src\routes\v3\organization\organization.routes.js
+C:\xampp\htdocs\emp-monitor\Backend\admin\src\App.js
+C:\xampp\htdocs\emp-monitor\Backend\admin\src\routes\v3\modules.js
+C:\xampp\htdocs\emp-monitor\Backend\admin\src\routes\v3\useractivity\useractivity.routes.js
+C:\xampp\htdocs\emp-monitor\Backend\admin\src\routes\v3\screenshots\screenshot.routes.js
+C:\xampp\htdocs\emp-monitor\Backend\admin\src\routes\v3\settings\settings.routes.js
+C:\xampp\htdocs\emp-monitor\Backend\admin\src\routes\v3\pwdrecover\pwdrecover.routes.js
+C:\xampp\htdocs\emp-monitor\Backend\admin\src\routes\v3\internalProjectManagement\project\Project.model.js
+C:\xampp\htdocs\emp-monitor\Backend\admin\src\routes\v3\internalProjectManagement\task\Task.model.js
+C:\xampp\htdocs\emp-monitor\Backend\admin\src\routes\v3\deleteOrgData\delOrganization.routes.js
+2026-05-17T12:36:36.407Z [FileStreamRotator] Date format not suitable for daily rotation. Changing date format to 'YMD'
+2026-05-17 18:36:36 [31merror[39m: ---warning---DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.---warning message--undefined---
+2026-05-17 18:36:36 [31merror[39m: ---warning---Warning: Duplicate schema index on {"organization_id":1} found. This is often due to declaring an index using both "index: true" and "schema.index()". Please remove the duplicate index definition.---warning message--undefined---
+2026-05-17 18:36:36 [31merror[39m: ---warning---Warning: Duplicate schema index on {"organization_id":1} found. This is often due to declaring an index using both "index: true" and "schema.index()". Please remove the duplicate index definition.---warning message--undefined---
+== Application started at 3000 ==
+2026-05-17 18:36:36 [31merror[39m: ---warning---NOTE: The AWS SDK for JavaScript (v2) has reached end-of-support.
+It will no longer receive updates or releases.
+
+Please migrate your code to use AWS SDK for JavaScript (v3).
+For more information, check the blog post at https://a.co/cUPnyil---warning message--undefined---
+== Mongo connected ==
+=== Redis server conencted ===
+[v1/auth/admin] synced — empcloud seats: 100 , monitor users: 0
+[0mPOST /api/v1/auth/admin [32m200[0m 25.198 ms - 1793[0m
+[0mPOST /api/v3/department/get-departments [32m200[0m 35.703 ms - 88[0m
+[0mPOST /api/v3/location/get-locations-dept [32m200[0m 42.981 ms - 203[0m
+[0mPOST /api/v3/user/fetch-users [32m200[0m 45.536 ms - 70[0m
+[0mGET /api/v3/settings/roles?skip=0&limit=9999 [32m200[0m 66.333 ms - 657[0m
+[0mGET /api/v3/settings/roles?skip=0&limit=9999 [32m200[0m 64.458 ms - 657[0m
+[0mPOST /api/v3/department/get-departments [32m200[0m 18.904 ms - 88[0m
+[0mGET /api/v3/organization-shift/find_by?skip=0&limit=9999 [32m200[0m 71.015 ms - 470[0m
+[0mPOST /api/v3/user/fetch-users [32m200[0m 80.361 ms - 70[0m
+[0mPOST /api/v3/location/get-locations-dept [32m200[0m 92.552 ms - 203[0m
+[0mGET /api/v3/organization-shift/find_by?skip=0&limit=9999 [32m200[0m 78.726 ms - 470[0m
+[v1/auth/admin] synced — empcloud seats: 100 , monitor users: 0
+[0mPOST /api/v1/auth/admin [32m200[0m 33.141 ms - 1793[0m
+[0mPOST /api/v3/user/fetch-users [32m200[0m 14.336 ms - 70[0m
+[0mGET /api/v3/user/removed-user-list?fromDate=2026-04-17&toDate=2026-05-17 [32m200[0m 7.762 ms - 76[0m
+[0mGET /api/v3/dashboard/top-app-web?type=2&start_date=2026-05-17&end_date=2026-05-17 [32m200[0m 54.828 ms - 60[0m
+[0mGET /api/v3/dashboard/top-app-web?type=2&start_date=2026-05-16&end_date=2026-05-16 [32m200[0m 55.441 ms - 60[0m
+[0mGET /api/v3/dashboard/activity-breakdown?from_date=2026-05-17&to_date=2026-05-17 [32m200[0m 59.503 ms - 112[0m
+[0mGET /api/v3/dashboard/activity-breakdown?from_date=2026-05-15&to_date=2026-05-17 [32m200[0m 59.751 ms - 112[0m
+[0mGET /api/v3/dashboard/employees?date=2026-05-17 [32m200[0m 63.298 ms - 164[0m
+[0mGET /api/v3/dashboard/top-app-web?type=2&start_date=2026-05-17&end_date=2026-05-17 [32m200[0m 68.825 ms - 60[0m
+[0mGET /api/v3/dashboard/top-app-web?type=2&start_date=2026-05-17&end_date=2026-05-17 [32m200[0m 19.571 ms - 60[0m
+[0mGET /api/v3/dashboard/activity-breakdown?from_date=2026-05-15&to_date=2026-05-17 [32m200[0m 22.378 ms - 112[0m
+[0mGET /api/v3/dashboard/activity-breakdown?from_date=2026-05-17&to_date=2026-05-17 [32m200[0m 24.558 ms - 112[0m
+[0mGET /api/v3/dashboard/top-app-web?type=2&start_date=2026-05-16&end_date=2026-05-16 [32m200[0m 26.863 ms - 60[0m
+[0mGET /api/v3/dashboard/employees?date=2026-05-17 [32m200[0m 29.583 ms - 164[0m
+[0mGET /api/v3/dashboard/top-app-web?type=2&start_date=2026-05-17&end_date=2026-05-17 [32m200[0m 29.671 ms - 60[0m
+[0mPOST /api/v3/location/get-locations [32m200[0m 13.989 ms - 111[0m
+[0mGET /api/v3/dashboard/top-app-web?type=1&start_date=2026-05-17&end_date=2026-05-17 [32m200[0m 15.501 ms - 56[0m
+[0mGET /api/v3/dashboard/top-app-web?type=1&start_date=2026-05-17&end_date=2026-05-17 [32m200[0m 17.362 ms - 56[0m
+[0mGET /api/v3/dashboard/top-app-web?type=1&start_date=2026-05-16&end_date=2026-05-16 [32m200[0m 19.115 ms - 56[0m
+[0mPOST /api/v3/location/get-locations-dept [32m200[0m 20.204 ms - 203[0m
+[0mGET /api/v3/dashboard/productive-and-nonproductive?type=1&from_date=2026-05-17&to_date=2026-05-17 [32m200[0m 28.068 ms - 52[0m
+[0mGET /api/v3/timesheet/timesheet?skip=0&limit=10&location_id=0&department_id=0&employee_id=0&start_date=2026-05-16T18%3A30%3A00.000Z&end_date=2026-05-17T18%3A29%3A59.999Z&sortColumn=Active+Hours&sortOrder=A [32m200[0m 22.513 ms - 87[0m
+[0mGET /api/v3/timesheet/timesheet?skip=0&limit=10&location_id=0&department_id=0&employee_id=0&start_date=2026-05-16T18%3A30%3A00.000Z&end_date=2026-05-17T18%3A29%3A59.999Z&sortColumn=Active+Hours&sortOrder=D [32m200[0m 76.463 ms - 87[0m
+[0mGET /api/v3/dashboard/productive-and-nonproductive?type=1&from_date=2026-05-17&to_date=2026-05-17 [32m200[0m 74.684 ms - 52[0m
+[0mGET /api/v3/dashboard/productive-and-nonproductive?type=2&from_date=2026-05-17&to_date=2026-05-17 [32m200[0m 80.784 ms - 52[0m
+[0mGET /api/v3/dashboard/productive-and-nonproductive?type=2&from_date=2026-05-17&to_date=2026-05-17 [32m200[0m 76.329 ms - 52[0m
+[0mGET /api/v3/timesheet/timesheet?skip=0&limit=10&location_id=0&department_id=0&employee_id=0&start_date=2026-05-16T18%3A30%3A00.000Z&end_date=2026-05-17T18%3A29%3A59.999Z&sortColumn=Active+Hours&sortOrder=D [32m200[0m 77.972 ms - 87[0m
+[0mGET /api/v3/timesheet/timesheet?skip=0&limit=10&location_id=0&department_id=0&employee_id=0&start_date=2026-05-16T18%3A30%3A00.000Z&end_date=2026-05-17T18%3A29%3A59.999Z&sortColumn=Active+Hours&sortOrder=A [32m200[0m 18.957 ms - 87[0m
+[0mGET /api/v3/dashboard/top-app-web?type=1&start_date=2026-05-17&end_date=2026-05-17 [32m200[0m 18.252 ms - 56[0m
+[0mGET /api/v3/dashboard/top-app-web?type=1&start_date=2026-05-16&end_date=2026-05-16 [32m200[0m 18.494 ms - 56[0m
+[0mGET /api/v3/dashboard/performance?category=location&type=neu&start_date=2026-05-17&end_date=2026-05-17 [32m200[0m 21.276 ms - 69[0m
+[0mGET /api/v3/dashboard/performance?category=department&type=pro&start_date=2026-05-17&end_date=2026-05-17 [32m200[0m 21.728 ms - 71[0m
+[0mPOST /api/v3/location/get-locations [32m200[0m 12.234 ms - 111[0m
+[0mGET /api/v3/dashboard/top-app-web?type=1&start_date=2026-05-17&end_date=2026-05-17 [32m200[0m 14.707 ms - 56[0m
+[0mGET /api/v3/dashboard/productive-and-nonproductive?type=1&from_date=2026-05-17&to_date=2026-05-17 [32m200[0m 14.372 ms - 52[0m
+[0mGET /api/v3/dashboard/productive-and-nonproductive?type=2&from_date=2026-05-17&to_date=2026-05-17 [32m200[0m 15.862 ms - 52[0m
+[0mPOST /api/v3/location/get-locations-dept [32m200[0m 18.162 ms - 203[0m
+[0mGET /api/v3/timesheet/timesheet?skip=0&limit=10&location_id=0&department_id=0&employee_id=0&start_date=2026-05-16T18%3A30%3A00.000Z&end_date=2026-05-17T18%3A29%3A59.999Z&sortColumn=Active+Hours&sortOrder=D [32m200[0m 23.589 ms - 87[0m
+[0mGET /api/v3/timesheet/timesheet?skip=0&limit=10&location_id=0&department_id=0&employee_id=0&start_date=2026-05-16T18%3A30%3A00.000Z&end_date=2026-05-17T18%3A29%3A59.999Z&sortColumn=Active+Hours&sortOrder=A [32m200[0m 19.021 ms - 87[0m
+[0mGET /api/v3/timesheet/timesheet?skip=0&limit=10&location_id=0&department_id=0&employee_id=0&start_date=2026-05-16T18%3A30%3A00.000Z&end_date=2026-05-17T18%3A29%3A59.999Z&sortColumn=Active+Hours&sortOrder=D [32m200[0m 14.112 ms - 87[0m
+[0mGET /api/v3/timesheet/timesheet?skip=0&limit=10&location_id=0&department_id=0&employee_id=0&start_date=2026-05-16T18%3A30%3A00.000Z&end_date=2026-05-17T18%3A29%3A59.999Z&sortColumn=Active+Hours&sortOrder=A [32m200[0m 14.485 ms - 87[0m
+[0mGET /api/v3/dashboard/productive-and-nonproductive?type=1&from_date=2026-05-17&to_date=2026-05-17 [32m200[0m 22.324 ms - 52[0m
+[0mGET /api/v3/dashboard/productive-and-nonproductive?type=2&from_date=2026-05-17&to_date=2026-05-17 [32m200[0m 22.890 ms - 52[0m
+[0mGET /api/v3/dashboard/performance?category=location&type=neu&start_date=2026-05-17&end_date=2026-05-17 [32m200[0m 13.933 ms - 69[0m
+[0mGET /api/v3/dashboard/performance?category=department&type=pro&start_date=2026-05-17&end_date=2026-05-17 [32m200[0m 7.105 ms - 71[0m
+[0mGET /api/v3/settings/client-stats [32m200[0m 7.618 ms - 79[0m
+[0mGET /api/v3/settings/client-stats [32m200[0m 7.329 ms - 79[0m
+[0mGET /api/v3/external/all-employee?skip=0&limit=9999 [32m200[0m 9.708 ms - 70[0m
+[0mGET /api/v3/external/all-employee?skip=0&limit=9999 [32m200[0m 10.851 ms - 70[0m
+[0mPOST /api/v3/user/users [32m200[0m 9.851 ms - 69[0m
+[0mPOST /api/v3/user/users [32m200[0m 9.903 ms - 69[0m
+[0mGET /api/v3/user/get-non-admin [32m200[0m 11.833 ms - 70[0m
+[0mGET /api/v3/user/get-non-admin [32m200[0m 13.252 ms - 70[0m
+[0mGET /api/v3/user/get-all-nonadmin [32m200[0m 5.066 ms - 60[0m
+[0mGET /api/v3/user/get-all-nonadmin [32m200[0m 6.144 ms - 60[0m
+[0mGET /api/v3/mobile/admin-dashboard/fetch-project?skip=0&limit=10 [32m200[0m 44.251 ms - 385[0m
+[0mGET /api/v3/mobile/admin-dashboard/fetch-project?skip=0&limit=10 [32m200[0m 15.512 ms - 385[0m
+[0mGET /api/v3/mobile/admin-dashboard/fetch-project?skip=0&limit=10 [32m200[0m 80.218 ms - 385[0m
+[0mPOST /api/v3/user/users [32m200[0m 10.703 ms - 69[0m
+[0mPOST /api/v3/user/users [32m200[0m 11.155 ms - 69[0m
+[0mGET /api/v3/user/get-non-admin [32m200[0m 17.398 ms - 70[0m
+[0mGET /api/v3/user/get-non-admin [32m200[0m 21.652 ms - 70[0m
+[0mGET /api/v3/mobile/admin-dashboard/fetch-project?skip=0&limit=999999 [32m200[0m 21.506 ms - 385[0m
+[0mGET /api/v3/mobile/admin-dashboard/fetch-project?skip=0&limit=999999 [32m200[0m 21.594 ms - 385[0m
+[0mGET /api/v3/user/get-all-nonadmin [32m200[0m 2.583 ms - 60[0m
+[0mGET /api/v3/user/get-all-nonadmin [32m200[0m 2.963 ms - 60[0m
+[0mGET /api/v3/mobile/admin-dashboard/fetch-task-list-multiple-employee?skip=0&limit=10&start_date=2026-05-17T00%3A00%3A00.000Z&end_date=2026-05-17T00%3A00%3A00.000Z [32m200[0m 21.142 ms - 65[0m
+[0mGET /api/v3/mobile/admin-dashboard/fetch-task-list-multiple-employee?skip=0&limit=10&start_date=2026-05-17T00%3A00%3A00.000Z&end_date=2026-05-17T00%3A00%3A00.000Z [32m200[0m 10.003 ms - 65[0m
+[0mGET /api/v3/mobile/admin-dashboard/fetch-task-list-multiple-employee?skip=0&limit=10&start_date=2026-05-17T00%3A00%3A00.000Z&end_date=2026-05-17T00%3A00%3A00.000Z [32m200[0m 10.626 ms - 65[0m
+[0mGET /api/v3/mobile/geo-location/get-all-employees?status= [32m200[0m 4.309 ms - 82[0m
+[0mGET /api/v3/mobile/geo-location/get-all-employees?status= [32m200[0m 20.574 ms - 82[0m
+[0mGET /api/v3/alerts-and-notifications/alerts/find-by?skip=0&limit=4&from=2026-04-16T18%3A00%3A00.000Z&to=2026-05-17T17%3A59%3A59.999Z&sort_by%5Bdatetime%5D=DESC [32m200[0m 16.850 ms - 66[0m
+[0mPOST /api/v3/location/get-locations-dept [32m200[0m 6.648 ms - 203[0m
+[0mPOST /api/v3/location/get-locations-dept [32m200[0m 6.714 ms - 203[0m
+[0mPOST /api/v3/user/fetch-users [32m200[0m 23.248 ms - 70[0m
+[0mPOST /api/v3/user/fetch-users [32m200[0m 27.191 ms - 70[0m
+[0mGET /api/v3/alerts-and-notifications/find-by?skip=0&limit=10 [32m200[0m 15.068 ms - 66[0m
+[0mGET /api/v3/alerts-and-notifications/find-by?skip=0&limit=10 [32m200[0m 17.595 ms - 66[0m
+[0mGET /api/v3/alerts-and-notifications/find-by?skip=0&limit=10 [32m200[0m 19.669 ms - 66[0m
+[0mPOST /api/v3/location/get-locations [32m200[0m 13.630 ms - 111[0m
+[0mPOST /api/v3/location/get-locations-dept [32m200[0m 18.982 ms - 203[0m
+[0mPOST /api/v3/user/fetch-users [32m200[0m 26.899 ms - 70[0m
+[0mPOST /api/v3/location/get-locations [32m200[0m 15.609 ms - 111[0m
+[0mPOST /api/v3/user/fetch-users [32m200[0m 13.583 ms - 70[0m
+[0mPOST /api/v3/location/get-locations-dept [32m200[0m 14.599 ms - 203[0m
+[0mGET /api/v3/alerts-and-notifications/alerts/find-by?skip=0&limit=10&from=2026-05-16T18%3A00%3A00.000Z&to=2026-05-17T17%3A59%3A59.999Z [32m200[0m 16.487 ms - 66[0m
+[0mGET /api/v3/alerts-and-notifications/alerts/find-by?skip=0&limit=10&from=2026-05-16T18%3A00%3A00.000Z&to=2026-05-17T17%3A59%3A59.999Z [32m200[0m 24.404 ms - 66[0m
+[0mGET /api/v3/alerts-and-notifications/alerts/find-by?skip=0&limit=10&from=2026-05-16T18%3A00%3A00.000Z&to=2026-05-17T17%3A59%3A59.999Z [32m200[0m 22.313 ms - 66[0m
+[0mPOST /api/v3/department/get-departments [32m200[0m 8.864 ms - 88[0m
+[0mPOST /api/v3/department/get-departments [32m200[0m 7.579 ms - 88[0m
+[0mPOST /api/v3/location/get-locations-dept [32m200[0m 12.642 ms - 203[0m
+[0mPOST /api/v3/location/get-locations-dept [32m200[0m 11.616 ms - 203[0m
+[0mGET /api/v3/storage/get-storage-type-with-data [32m200[0m 6.882 ms - 114[0m
+[0mGET /api/v3/storage/get-storage-type-with-data [32m200[0m 7.892 ms - 114[0m
+[0mPOST /api/v3/department/get-departments-productivity-rules [32m200[0m 8.937 ms - 88[0m
+[0mPOST /api/v3/location/get-locations [32m200[0m 9.234 ms - 111[0m
+[0mPOST /api/v3/department/get-departments-productivity-rules [32m200[0m 8.167 ms - 88[0m
+[0mPOST /api/v3/user/users [32m200[0m 9.876 ms - 69[0m
+[0mPOST /api/v3/location/get-locations [32m200[0m 7.884 ms - 111[0m
+[0mPOST /api/v3/user/users [32m200[0m 4.741 ms - 69[0m
+[0mGET /api/v3/settings/productivity-rankings?skip=0&limit=10&category_type=All [32m200[0m 21.578 ms - 141[0m
+[0mGET /api/v3/settings/productivity-rankings?skip=0&limit=10&category_type=All [32m200[0m 10.926 ms - 141[0m
+[0mPOST /api/v3/location/get-locations-dept [32m200[0m 25.412 ms - 203[0m
+[0mPOST /api/v3/location/get-locations-dept [32m200[0m 23.850 ms - 203[0m
+[0mGET /api/v3/settings/role/permissions [32m200[0m 17.790 ms - -[0m
+[0mGET /api/v3/settings/role/permissions [32m200[0m 19.387 ms - -[0m
+[0mGET /api/v3/settings/roles?skip=0&limit=10 [32m200[0m 28.887 ms - 655[0m
+[0mGET /api/v3/settings/roles?skip=0&limit=10 [32m200[0m 28.729 ms - 655[0m
+[0mPUT /api/v3/settings/role [32m200[0m 17.423 ms - 200[0m
+[0mPUT /api/v3/settings/role [32m200[0m 14.041 ms - 201[0m
+[0mPUT /api/v3/settings/role [32m200[0m 20.932 ms - 202[0m
+[0mPUT /api/v3/settings/role [32m200[0m 11.315 ms - 201[0m
+[0mGET /api/v3/settings/roles?role_id=2 [32m200[0m 11.892 ms - 273[0m
+[0mGET /api/v3/settings/roles?role_id=2 [32m200[0m 12.234 ms - 273[0m
+[0mPOST /api/v3/location/get-locations [32m200[0m 21.353 ms - 111[0m
+[0mPOST /api/v3/location/get-locations [32m200[0m 18.832 ms - 111[0m
+[0mPOST /api/v3/location/get-locations-dept [32m200[0m 32.511 ms - 203[0m
+[0mPOST /api/v3/user/fetch-users [32m200[0m 28.770 ms - 70[0m
+[0mPOST /api/v3/location/get-locations-dept [32m200[0m 24.005 ms - 203[0m
+[0mPOST /api/v3/user/fetch-users [32m200[0m 87.960 ms - 70[0m
+[0mGET /api/v3/system-logs?startDate=2026-05-17&endDate=2026-05-17&limit=10&offset=0&type=2,3,4,5 [32m200[0m 80.264 ms - 87[0m
+[0mGET /api/v3/system-logs?startDate=2026-05-17&endDate=2026-05-17&limit=10&offset=0&type=2,3,4,5 [32m200[0m 80.465 ms - 87[0m
+[0mGET /api/v3/system-logs?startDate=2026-05-17&endDate=2026-05-17&limit=10&offset=0&type=2,3,4,5 [32m200[0m 77.523 ms - 87[0m
+[0mPOST /api/v3/location/get-locations [32m200[0m 13.143 ms - 111[0m
+[0mPOST /api/v3/location/get-locations [32m200[0m 34.743 ms - 111[0m
+[0mPOST /api/v3/location/get-locations-dept [32m200[0m 43.601 ms - 203[0m
+[0mPOST /api/v3/location/get-locations-dept [32m200[0m 104.406 ms - 203[0m
+[0mPOST /api/v3/user/fetch-users [32m200[0m 111.482 ms - 70[0m
+[0mPOST /api/v3/user/fetch-users [32m200[0m 166.968 ms - 70[0m
+[0mGET /api/v3/system-logs?startDate=2026-05-17&endDate=2026-05-17&limit=10&offset=0&type=10 [32m200[0m 10.979 ms - 87[0m
+[0mGET /api/v3/system-logs?startDate=2026-05-17&endDate=2026-05-17&limit=10&offset=0&type=10 [32m200[0m 11.238 ms - 87[0m
+[0mGET /api/v3/system-logs?startDate=2026-05-17&endDate=2026-05-17&limit=10&offset=0&type=10 [32m200[0m 11.110 ms - 87[0m
+[0mPOST /api/v3/location/get-locations [32m200[0m 11.479 ms - 111[0m
+[0mPOST /api/v3/location/get-locations-dept [32m200[0m 16.024 ms - 203[0m
+[0mPOST /api/v3/location/get-locations [32m200[0m 23.713 ms - 111[0m
+[0mPOST /api/v3/user/fetch-users [32m200[0m 25.875 ms - 70[0m
+[0mPOST /api/v3/location/get-locations-dept [32m200[0m 22.254 ms - 203[0m
+[0mPOST /api/v3/user/fetch-users [32m200[0m 19.387 ms - 70[0m
+[0mGET /api/v3/email-monitoring/get-email-monitoring?&start_date=2026-05-17&end_date=2026-05-17&type=0&limit=10&skip=0 [31m500[0m 29.363 ms - 98[0m
+[0mGET /api/v3/email-monitoring/get-email-monitoring?&start_date=2026-05-17&end_date=2026-05-17&type=0&limit=10&skip=0 [31m500[0m 15.219 ms - 98[0m
+[0mGET /api/v3/email-monitoring/get-email-monitoring?&start_date=2026-05-17&end_date=2026-05-17&type=0&limit=10&skip=0 [31m500[0m 12.585 ms - 98[0m
+[0mGET /api/v3/alerts-and-notifications/alerts/find-by?skip=0&limit=4&from=2026-04-16T18%3A00%3A00.000Z&to=2026-05-17T17%3A59%3A59.999Z&sort_by%5Bdatetime%5D=DESC [32m200[0m 16.287 ms - 66[0m
+[0mPOST /api/v3/user/users [32m200[0m 3.874 ms - 69[0m
+[0mPOST /api/v3/user/users [32m200[0m 4.353 ms - 69[0m
+[0mGET /api/v3/settings/get-auto-time-claim-status [32m200[0m 15.036 ms - 86[0m
+[0mGET /api/v3/settings/get-auto-time-claim-status [32m200[0m 15.079 ms - 86[0m
+[0mGET /api/v3/settings/activity-request/get?from_date=2026-04-17&to_date=2026-05-17&type=1&limit=10&skip=0 [32m200[0m 19.712 ms - 67[0m
+[0mGET /api/v3/settings/activity-request/get?from_date=2026-04-17&to_date=2026-05-17&type=1&limit=10&skip=0 [32m200[0m 21.935 ms - 67[0m
+[0mGET /api/v3/settings/activity-request/get?from_date=2026-04-17&to_date=2026-05-17&type=1&limit=10&skip=0 [32m200[0m 19.899 ms - 67[0m
+[0mPOST /api/v3/location/get-locations [32m200[0m 17.284 ms - 111[0m
+[0mPOST /api/v3/location/get-locations [32m200[0m 14.061 ms - 111[0m
+[0mPOST /api/v3/location/get-locations-dept [32m200[0m 21.193 ms - 203[0m
+[0mPOST /api/v3/user/fetch-users [32m200[0m 24.049 ms - 70[0m
+[0mPOST /api/v3/user/fetch-users [32m200[0m 26.829 ms - 70[0m
+[0mPOST /api/v3/location/get-locations-dept [32m200[0m 10.264 ms - 203[0m
+[0mPOST /api/v3/user/fetch-users [32m200[0m 10.575 ms - 70[0m

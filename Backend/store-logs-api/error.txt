@@ -1,0 +1,37 @@
+﻿
+> emp-service@0.0.1 start
+> nest start
+
+[32m[Nest] 17344  - [39m05/17/2026, 6:16:19 PM [32m    LOG[39m [38;5;3m[NestFactory] [39m[32mStarting Nest application...[39m
+[32m[Nest] 17344  - [39m05/17/2026, 6:16:19 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mMongooseModule dependencies initialized[39m[38;5;3m +51ms[39m
+[32m[Nest] 17344  - [39m05/17/2026, 6:16:19 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mMulterModule dependencies initialized[39m[38;5;3m +1ms[39m
+[32m[Nest] 17344  - [39m05/17/2026, 6:16:19 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mHttpModule dependencies initialized[39m[38;5;3m +2ms[39m
+[32m[Nest] 17344  - [39m05/17/2026, 6:16:19 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mConfigHostModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 17344  - [39m05/17/2026, 6:16:19 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mDiscoveryModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 17344  - [39m05/17/2026, 6:16:19 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mRouterModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 17344  - [39m05/17/2026, 6:16:19 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mHelperModule dependencies initialized[39m[38;5;3m +1ms[39m
+[32m[Nest] 17344  - [39m05/17/2026, 6:16:19 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mConfigModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 17344  - [39m05/17/2026, 6:16:19 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mConfigModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 17344  - [39m05/17/2026, 6:16:19 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mRedisModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 17344  - [39m05/17/2026, 6:16:19 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mAppModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 17344  - [39m05/17/2026, 6:16:19 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mTimesheetModule dependencies initialized[39m[38;5;3m +1ms[39m
+[32m[Nest] 17344  - [39m05/17/2026, 6:16:19 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mNestEventModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 17344  - [39m05/17/2026, 6:16:19 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mAuthModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 17344  - [39m05/17/2026, 6:16:19 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mMongooseCoreModule dependencies initialized[39m[38;5;3m +47ms[39m
+[32m[Nest] 17344  - [39m05/17/2026, 6:16:19 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mMongooseModule dependencies initialized[39m[38;5;3m +10ms[39m
+[32m[Nest] 17344  - [39m05/17/2026, 6:16:19 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mMongooseDBModule dependencies initialized[39m[38;5;3m +1ms[39m
+[32m[Nest] 17344  - [39m05/17/2026, 6:16:19 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mDesktopModule dependencies initialized[39m[38;5;3m +4ms[39m
+[32m[Nest] 17344  - [39m05/17/2026, 6:16:19 PM [32m    LOG[39m [38;5;3m[RedisModule] [39m[32mdefault: the connection was successfully established[39m[38;5;3m +11ms[39m
+[32m[Nest] 17344  - [39m05/17/2026, 6:16:19 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mSequelizeDbModule dependencies initialized[39m[38;5;3m +10ms[39m
+[32m[Nest] 17344  - [39m05/17/2026, 6:16:19 PM [32m    LOG[39m [38;5;3m[RoutesResolver] [39m[32mAppController {/api}:[39m[38;5;3m +64ms[39m
+[32m[Nest] 17344  - [39m05/17/2026, 6:16:19 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api, GET} route[39m[38;5;3m +1ms[39m
+[32m[Nest] 17344  - [39m05/17/2026, 6:16:19 PM [32m    LOG[39m [38;5;3m[RoutesResolver] [39m[32mDesktopController {/api/v1/desktop}:[39m[38;5;3m +0ms[39m
+[32m[Nest] 17344  - [39m05/17/2026, 6:16:19 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/v1/desktop/add-activity-log, POST} route[39m[38;5;3m +1ms[39m
+[32m[Nest] 17344  - [39m05/17/2026, 6:16:19 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/v1/desktop/add-system-log, POST} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 17344  - [39m05/17/2026, 6:16:19 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/v1/desktop/upload-screenshots, POST} route[39m[38;5;3m +1ms[39m
+[32m[Nest] 17344  - [39m05/17/2026, 6:16:19 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/v1/desktop/upload-screen-records, POST} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 17344  - [39m05/17/2026, 6:16:19 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/v1/desktop/feature-status, GET} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 17344  - [39m05/17/2026, 6:16:19 PM [32m    LOG[39m [38;5;3m[RoutesResolver] [39m[32mTimesheetController {/api/v1/timesheet}:[39m[38;5;3m +0ms[39m
+[32m[Nest] 17344  - [39m05/17/2026, 6:16:19 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/v1/timesheet/record-clock-in, POST} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 17344  - [39m05/17/2026, 6:16:19 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/v1/timesheet/clock-in, POST} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 17344  - [39m05/17/2026, 6:16:19 PM [32m    LOG[39m [38;5;3m[NestApplication] [39m[32mNest application successfully started[39m[38;5;3m +2ms[39m

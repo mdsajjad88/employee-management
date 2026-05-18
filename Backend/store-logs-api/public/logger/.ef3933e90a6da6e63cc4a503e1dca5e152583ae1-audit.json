@@ -1,0 +1,14 @@
+{
+    "keep": {
+        "days": true,
+        "amount": 5
+    },
+    "auditLog": "C:\\xampp\\htdocs\\emp-monitor\\Backend\\store-logs-api\\public\\logger\\.ef3933e90a6da6e63cc4a503e1dca5e152583ae1-audit.json",
+    "files": [
+        {
+            "date": 1779019645280,
+            "name": "C:\\xampp\\htdocs\\emp-monitor\\Backend\\store-logs-api\\public\\logger\\2026-05-17-error.log",
+            "hash": "c122e64d0943317d4e284f207e200b54"
+        }
+    ]
+}

@@ -1,0 +1,21 @@
+{
+    "keepSettings": {
+        "type": 1,
+        "amount": 10
+    },
+    "auditFilename": "audit.json",
+    "hashType": "md5",
+    "extension": "",
+    "files": [
+        {
+            "date": 1779021255336,
+            "name": "C:\\xampp\\htdocs\\emp-monitor\\Backend\\admin\\src\\logger\\responseLog\\20260517-response.log.0",
+            "hash": "24bc1f5efb6eb6e313a7f7d34d43f5fd"
+        },
+        {
+            "date": 1779021282329,
+            "name": "C:\\xampp\\htdocs\\emp-monitor\\Backend\\admin\\src\\logger\\responseLog\\20260517-response.log.20260517",
+            "hash": "e11daab23fcec57dcc3ab9cbf1ce5fae"
+        }
+    ]
+}

@@ -1,0 +1,36 @@
+2026-05-17 18:34:15 22700 error: ---warning---DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.---warning message--undefined---
+2026-05-17 18:34:15 22700 error: ---warning---Warning: Duplicate schema index on {"organization_id":1} found. This is often due to declaring an index using both "index: true" and "schema.index()". Please remove the duplicate index definition.---warning message--undefined---
+2026-05-17 18:34:15 22700 error: ---warning---Warning: Duplicate schema index on {"organization_id":1} found. This is often due to declaring an index using both "index: true" and "schema.index()". Please remove the duplicate index definition.---warning message--undefined---
+2026-05-17 18:34:15 22700 error: ---unhandledRejection---SyntaxError: The URL 'your_websocket_server_url_here' is invalid---Unhandled Rejection at Promise--[object Promise]---
+2026-05-17 18:34:15 22700 error: ---warning---NOTE: The AWS SDK for JavaScript (v2) has reached end-of-support.
+It will no longer receive updates or releases.
+
+Please migrate your code to use AWS SDK for JavaScript (v3).
+For more information, check the blog post at https://a.co/cUPnyil---warning message--undefined---
+2026-05-17 18:34:43 22700 error: ---uncaughtException---Error: EPIPE: broken pipe, write---Uncaught Exception thrown---
+2026-05-17 18:35:06 13744 error: ---warning---DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.---warning message--undefined---
+2026-05-17 18:35:06 13744 error: ---warning---Warning: Duplicate schema index on {"organization_id":1} found. This is often due to declaring an index using both "index: true" and "schema.index()". Please remove the duplicate index definition.---warning message--undefined---
+2026-05-17 18:35:06 13744 error: ---warning---Warning: Duplicate schema index on {"organization_id":1} found. This is often due to declaring an index using both "index: true" and "schema.index()". Please remove the duplicate index definition.---warning message--undefined---
+2026-05-17 18:35:06 13744 error: ---unhandledRejection---SyntaxError: The URL 'your_websocket_server_url_here' is invalid---Unhandled Rejection at Promise--[object Promise]---
+2026-05-17 18:35:06 13744 error: ---warning---NOTE: The AWS SDK for JavaScript (v2) has reached end-of-support.
+It will no longer receive updates or releases.
+
+Please migrate your code to use AWS SDK for JavaScript (v3).
+For more information, check the blog post at https://a.co/cUPnyil---warning message--undefined---
+2026-05-17 18:35:54 23264 error: ---warning---DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.---warning message--undefined---
+2026-05-17 18:35:54 23264 error: ---warning---Warning: Duplicate schema index on {"organization_id":1} found. This is often due to declaring an index using both "index: true" and "schema.index()". Please remove the duplicate index definition.---warning message--undefined---
+2026-05-17 18:35:54 23264 error: ---warning---Warning: Duplicate schema index on {"organization_id":1} found. This is often due to declaring an index using both "index: true" and "schema.index()". Please remove the duplicate index definition.---warning message--undefined---
+2026-05-17 18:35:54 23264 error: ---unhandledRejection---SyntaxError: The URL 'your_websocket_server_url_here' is invalid---Unhandled Rejection at Promise--[object Promise]---
+2026-05-17 18:35:54 23264 error: ---warning---NOTE: The AWS SDK for JavaScript (v2) has reached end-of-support.
+It will no longer receive updates or releases.
+
+Please migrate your code to use AWS SDK for JavaScript (v3).
+For more information, check the blog post at https://a.co/cUPnyil---warning message--undefined---
+2026-05-17 18:36:36 9288 error: ---warning---DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.---warning message--undefined---
+2026-05-17 18:36:36 9288 error: ---warning---Warning: Duplicate schema index on {"organization_id":1} found. This is often due to declaring an index using both "index: true" and "schema.index()". Please remove the duplicate index definition.---warning message--undefined---
+2026-05-17 18:36:36 9288 error: ---warning---Warning: Duplicate schema index on {"organization_id":1} found. This is often due to declaring an index using both "index: true" and "schema.index()". Please remove the duplicate index definition.---warning message--undefined---
+2026-05-17 18:36:36 9288 error: ---warning---NOTE: The AWS SDK for JavaScript (v2) has reached end-of-support.
+It will no longer receive updates or releases.
+
+Please migrate your code to use AWS SDK for JavaScript (v3).
+For more information, check the blog post at https://a.co/cUPnyil---warning message--undefined---
